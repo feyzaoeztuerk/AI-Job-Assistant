@@ -1,26 +1,21 @@
-def calculate_match(text):
-    print(text)      # <-- HIER hinzufügen
+from src.skill_match import extract_skills
 
-    skills = [
-        "Python",
-        "SQL",
-        "Tableau",
-        "Azure",
-        "Git",
-        "Power BI",
-        "UiPath",
-        "Celonis",
-        "Robotic Process Automation",
-        "Snowflake",
-        "Java"
-    ]
+
+def calculate_match(text, job_text):
+
+    skills = extract_skills(job_text)
 
     found = []
 
     for skill in skills:
         if skill.lower() in text.lower():
-            print("Gefunden:", skill)
             found.append(skill)
 
-    score = round(len(found) / len(skills) * 100)
-    return score, found
+    if len(skills) == 0:
+        score = 0
+    else:
+        score = round(len(found) / len(skills) * 100)
+
+    missing = [skill for skill in skills if skill not in found]
+
+    return score, found, missing

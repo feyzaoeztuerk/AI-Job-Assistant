@@ -1,63 +1,94 @@
-# AI Job Assistant
+# 🤖 AI Job Assistant
 
-An AI-powered job application assistant built with Python and the OpenAI API.
+An AI-powered Job Application Assistant built with **Python**, **OpenAI API**, and **Streamlit**.
 
-The application analyzes job descriptions, compares them with a candidate's CV, calculates a skill match, and generates a tailored cover letter automatically.
-
----
-
-## Features
-
-- Read job descriptions from text files
-- Read CVs from PDF files
-- Analyze job requirements using OpenAI
-- Generate personalized cover letters
-- Calculate skill match percentage
-- Display detected skills
-- Save generated cover letters
+The application allows users to upload their CV as a PDF, paste a job description, analyze the skill match, and automatically generate a personalized cover letter.
 
 ---
 
-## Technologies
+# Features
+## Screenshot
+
+![AI Job Assistant](images/screen1.png)
+
+- 📄 Upload CV as PDF
+- 📋 Paste any job description
+- 🤖 AI-powered job description analysis
+- 📊 Skill match calculation
+- ✅ Display matching skills
+- ❌ Display missing skills
+- 📝 Automatic cover letter generation
+- 💾 Save generated cover letter
+- 🌐 User-friendly Streamlit web interface
+
+---
+
+# Technologies
 
 - Python
+- Streamlit
 - OpenAI API
 - PyPDF
 - Git
+- GitHub
 - VS Code
 
 ---
 
-## Project Structure
+# Project Structure
 
 ```
 AI-Job-Assistant/
 │
-├── cv/
-│   └── cv.pdf
+├── app.py
+├── main.py
+├── config.py
+├── requirements.txt
+├── README.md
 │
 ├── data/
-│   └── job.txt
+│   └── sample_job.txt
 │
 ├── output/
-│   └── cover_letter.txt
 │
-├── src/
-│   ├── cover_letter.py
-│   ├── cv_reader.py
-│   ├── job_reader.py
-│   ├── matcher.py
-│   └── skill_match.py
-│
-├── config.py
-├── main.py
-├── requirements.txt
-└── README.md
+└── src/
+    ├── cover_letter.py
+    ├── cv_reader.py
+    ├── job_reader.py
+    ├── matcher.py
+    └── skill_match.py
 ```
 
 ---
 
-## Example Output
+# How to Run
+
+Install the required packages:
+
+```bash
+pip install -r requirements.txt
+```
+
+Start the application:
+
+```bash
+streamlit run app.py
+```
+
+---
+
+# Example Workflow
+
+1. Upload your CV (PDF)
+2. Paste the job description
+3. Click **Analyse starten**
+4. View the Match Score
+5. Review detected and missing skills
+6. Generate a personalized cover letter
+
+---
+
+# Example Output
 
 ```
 Match Score: 100%
@@ -78,16 +109,17 @@ Detected Skills
 
 ---
 
-## Future Improvements
+# Future Improvements
 
-- Streamlit web interface
-- ATS resume scoring
-- Automatic skill extraction
-- Interview question generator
-- Multi-job comparison
+- 📄 Export cover letter as PDF
+- 📊 ATS Resume Scoring
+- 💬 Interview Question Generator
+- 📁 Multiple CV Management
+- 📈 Compare multiple job offers
+- 🐳 Docker deployment
 
 ---
 
-## Author
+# Author
 
-Feyza Öztürk
+**Feyza Öztürk**

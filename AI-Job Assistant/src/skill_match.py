@@ -1,20 +1,27 @@
+from openai import OpenAI
 from config import client
 
-def analyze_job(job_text):
-    response = client.responses.create(
-        model="gpt-5",
-        input=f"""
-        Analysiere diese Stellenanzeige.
 
-        Gib zurück:
-        -wichtigste Skills
-        -Programmiersprachen
-        -Cloud Technologien
-        -Soft Skills
+def extract_skills(job_text):
+    prompt = f"""
+    Read the following job advertisement.
 
-        Stellenanzeige:
+    Extract only the required technical skills.
 
-        {job_text}
-        """
+    Return only a Python list.
+
+    Example:
+    ["Python", "SQL", "Power BI", "Azure"]
+
+    Job Advertisement:
+    {job_text}
+    """
+
+    response = client.chat.completions.create(
+        model="gpt-4.1-mini",
+        messages=[
+            {"role": "user", "content": prompt}
+        ]
     )
-    return response.output_text
+
+    return eval(response.choices[0].message.content)

@@ -1,7 +1,7 @@
 from pypdf import PdfReader
 
-def read_cv(file_path):
-    reader = PdfReader(file_path)
+def read_cv(pdf_file):
+    reader = PdfReader(pdf_file)
 
     text = ""
 

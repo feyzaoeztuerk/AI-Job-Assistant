@@ -1,21 +1,12 @@
-# Python
 __pycache__/
-*.py[cod]
-*.pyo
+*.pyc
 
-# Virtual environments
-.venv/
-venv/
-env/
-
-# Environment variables
 .env
 
-# VS Code
+output/
+
 .vscode/
 
-# macOS
-.DS_Store
+.streamlit/
 
-# Windows
-Thumbs.db
+.DS_Store
