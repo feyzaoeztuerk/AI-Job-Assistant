@@ -1,0 +1,11 @@
+Wir suchen einen AI Automation Engineer. 
+Anforderungen: 
+-Python
+-SQL
+-Git
+-Azure
+-Power BI
+
+Aufgaben:
+KI-Agenten entwickeln und Geschäftsprozesse automatisieren. 
+Daten analysieren

@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+
+.env
+
+output/
+
+.vscode/
+
+.streamlit/
+
+.DS_Store
