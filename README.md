@@ -9,7 +9,7 @@ The application allows users to upload their CV as a PDF, paste a job descriptio
 # Features
 ## Screenshot
 
-![AI Job Assistant](images/screen1.png)
+![AI Job Assistant](images/screen1.PNG)
 
 - 📄 Upload CV as PDF
 - 📋 Paste any job description
