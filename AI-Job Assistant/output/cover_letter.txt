@@ -1,0 +1,19 @@
+Betreff: Bewerbung als AI Automation Engineer
+
+Sehr geehrte Damen und Herren,
+
+mit großem Interesse habe ich Ihre Ausschreibung für die Position als AI Automation Engineer gelesen. Als Absolventin der Wirtschaftsinformatik mit fundierter Berufserfahrung in Data Analytics und Process Automation bringe ich genau die von Ihnen geforderten Kompetenzen in Python, SQL, Git, Azure und Power BI mit – kombiniert mit praktischer Erfahrung in der Entwicklung KI‑gestützter Automatisierungen.
+
+In meinen bisherigen Projekten habe ich End-to-End-Datenflüsse konzipiert und umgesetzt, performante SQL-Abfragen und Datenmodelle entwickelt sowie interaktive Power-BI-Dashboards erstellt, die Transparenz und datenbasierte Entscheidungen fördern. Mit Python habe ich robuste Automatisierungsskripte und Services realisiert, Code in Git versionssicher verwaltet und Lösungen in Azure-Umgebungen bereitgestellt. Dabei lege ich Wert auf sauberen, testbaren Code, reproduzierbare Pipelines und eine klare Dokumentation.
+
+Ergänzend zu den Kernanforderungen verfüge ich über praxiserprobte Erfahrung mit UiPath und Automation Anywhere für die Orchestrierung von RPA-Workflows sowie mit Celonis zur Process-Mining-gestützten Identifikation und Priorisierung von Automatisierungspotenzialen. Tableau und weitere BI-Tools setze ich gezielt ein, wenn es um schnelle Prototypen oder spezifische Reporting-Anforderungen geht.
+
+Besonders motiviert mich, KI-Agenten zu entwickeln, die Geschäftsprozesse Ende-zu-Ende automatisieren und messbaren Mehrwert schaffen – von der Datenanalyse über die Modellierung bis hin zur stabilen produktiven Umsetzung. Meine Schnittstellenkompetenz zwischen Business und IT hilft mir, Anforderungen präzise zu übersetzen und Lösungen iterativ, nutzerzentriert und effizient zu liefern.
+
+Gern überzeuge ich Sie in einem persönlichen Gespräch von meiner Eignung und zeige auf, wie ich Ihr Team unmittelbar verstärken kann. Ich freue mich auf Ihre Rückmeldung.
+
+Mit freundlichen Grüßen
+
+Feyza Öztürk
+
+Anlagen: Lebenslauf, Zeugnisse
